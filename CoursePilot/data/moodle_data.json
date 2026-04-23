@@ -1,0 +1,171 @@
+{
+  "courses": [
+    {
+      "course_code": "COM6003",
+      "course_name": "Artificial Intelligence and Machine Learning",
+      "teacher": "",
+      "semester": "2025/26 Semester 2",
+      "assignments": [
+        {
+          "title": "Project PPT submission",
+          "status": "unknown",
+          "deadline": "2026-04-12T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        },
+        {
+          "title": "Project report submission",
+          "status": "unknown",
+          "deadline": "2026-04-12T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        }
+      ],
+      "announcements": [],
+      "materials": []
+    },
+    {
+      "course_code": "COM6101",
+      "course_name": "Marketing Analytics with Machine Learning",
+      "teacher": "Dr. Lee",
+      "semester": "2025/26 Semester 2",
+      "assignments": [
+        {
+          "title": "COM6101 Assignment 1",
+          "status": "submitted",
+          "deadline": "2026-03-22T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": true,
+            "content": "Good structure, but the interpretation of lift can be more concise.",
+            "updated_at": "2026-04-16"
+          }
+        },
+        {
+          "title": "COM6101 Assignment 2",
+          "status": "unknown",
+          "deadline": "2026-04-13T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        }
+      ],
+      "announcements": [
+        {
+          "title": "Dataset Clarification",
+          "content": "Please use the updated dataset version for the final report.",
+          "date": "2026-04-12"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Lecture 8 - Model Evaluation",
+          "summary": "Covers ROC-AUC, PR-AUC, confusion matrix, and Top-K metrics.",
+          "uploaded_at": "2026-04-11"
+        },
+        {
+          "title": "Lecture 9 - Credit Scoring Models",
+          "summary": "Introduces logistic regression, tree models, and boosting for credit scoring.",
+          "uploaded_at": "2026-04-14"
+        }
+      ]
+    },
+    {
+      "course_code": "COM6102",
+      "course_name": "Distributed Systems and Cloud Computing",
+      "teacher": "",
+      "semester": "2025/26 Semester 2",
+      "assignments": [
+        {
+          "title": "Assignment 1 Submission",
+          "status": "unknown",
+          "deadline": "2026-03-01T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        },
+        {
+          "title": "Assignment 2 Submission",
+          "status": "unknown",
+          "deadline": "2026-04-05T23:59:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        }
+      ],
+      "announcements": [],
+      "materials": []
+    },
+    {
+      "course_code": "COM6104",
+      "course_name": "Topics in Data Science and Artificial Intelligence",
+      "teacher": "Dr. Chan",
+      "semester": "2025/26 Semester 2",
+      "assignments": [
+        {
+          "title": "Assignment submission",
+          "status": "unknown",
+          "deadline": "2026-04-12T23:55:00",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": true,
+            "content": "The problem definition is clear, but the workflow needs more detail.",
+            "updated_at": "2026-04-17"
+          }
+        },
+        {
+          "title": "12-XAI",
+          "status": "available",
+          "deadline": "",
+          "submitted_at": "",
+          "feedback": {
+            "feedback_found": false,
+            "content": "",
+            "updated_at": ""
+          }
+        }
+      ],
+      "announcements": [
+        {
+          "title": "New Project Guidance Posted",
+          "content": "Please review the updated project guidance before submission.",
+          "date": "2026-04-14"
+        },
+        {
+          "title": "Presentation Schedule Updated",
+          "content": "The presentation slots have been revised on Moodle.",
+          "date": "2026-04-16"
+        }
+      ],
+      "materials": [
+        {
+          "title": "Lecture 9 - Agentic AI Systems",
+          "summary": "Introduces planning, memory, and tool use in AI agents.",
+          "uploaded_at": "2026-04-13"
+        },
+        {
+          "title": "Lecture 10 - MCP and Tool Integration",
+          "summary": "Explains MCP-based tool usage in LLM applications.",
+          "uploaded_at": "2026-04-15"
+        }
+      ]
+    }
+  ]
+}

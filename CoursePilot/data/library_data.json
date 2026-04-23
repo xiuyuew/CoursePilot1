@@ -1,0 +1,213 @@
+{
+  "resources": [
+    {
+      "title": "Building Intelligent Agents",
+      "author": "A. Smith",
+      "topic": [
+        "agentic AI",
+        "LLM",
+        "tool use"
+      ],
+      "resource_type": "Book",
+      "description": "An introductory guide to agent planning, memory, and tool integration.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Practical LLM Workflows",
+      "author": "J. Lee",
+      "topic": [
+        "LLM",
+        "workflow design",
+        "agentic AI"
+      ],
+      "resource_type": "Book",
+      "description": "A practical introduction to task-oriented LLM systems and workflow design.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Understanding MCP for AI Applications",
+      "author": "R. Cheng",
+      "topic": [
+        "MCP",
+        "agentic AI",
+        "tool integration"
+      ],
+      "resource_type": "Article",
+      "description": "An overview of MCP-based tool integration in modern AI systems.",
+      "availability": "Online Access",
+      "location": "Online Database"
+    },
+    {
+      "title": "Academic Project Planning Guide",
+      "author": "M. Wong",
+      "topic": [
+        "coursework planning",
+        "project management",
+        "academic writing"
+      ],
+      "resource_type": "Guide",
+      "description": "A guide for planning and managing academic group projects effectively.",
+      "availability": "Online Access",
+      "location": "E-Library"
+    },
+    {
+      "title": "Beginner's Handbook of AI Systems",
+      "author": "S. Ho",
+      "topic": [
+        "AI systems",
+        "beginner",
+        "LLM"
+      ],
+      "resource_type": "Book",
+      "description": "A beginner-friendly overview of modern AI systems and their applications.",
+      "availability": "Checked Out",
+      "location": "Main Library"
+    },
+    {
+      "title": "Writing Better Technical Reports",
+      "author": "L. Yip",
+      "topic": [
+        "academic writing",
+        "coursework planning",
+        "report writing"
+      ],
+      "resource_type": "Guide",
+      "description": "Practical advice for writing clear and well-structured technical reports.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Evaluation Metrics for Machine Learning",
+      "author": "T. Ng",
+      "topic": [
+        "machine learning",
+        "evaluation",
+        "credit risk"
+      ],
+      "resource_type": "Book",
+      "description": "Explains classification metrics such as ROC-AUC, PR-AUC, confusion matrix, and lift.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Applied Credit Risk Modeling",
+      "author": "K. Lau",
+      "topic": [
+        "credit risk",
+        "machine learning",
+        "model evaluation"
+      ],
+      "resource_type": "Book",
+      "description": "A practical book on credit scoring, model selection, and risk analysis.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Resource Guide to Group Presentation Design",
+      "author": "P. Cheung",
+      "topic": [
+        "presentation",
+        "coursework planning",
+        "communication"
+      ],
+      "resource_type": "Guide",
+      "description": "A guide to structuring academic presentations and preparing group project decks.",
+      "availability": "Online Access",
+      "location": "E-Library"
+    },
+    {
+      "title": "Introduction to Research-Oriented AI Reading",
+      "author": "H. Lam",
+      "topic": [
+        "AI systems",
+        "research skills",
+        "beginner"
+      ],
+      "resource_type": "E-Resource",
+      "description": "An introductory resource for reading AI papers and understanding technical content.",
+      "availability": "Online Access",
+      "location": "Online Database"
+    },
+    {
+      "title": "Workflow Design for AI Systems",
+      "author": "M. Wong",
+      "topic": [
+        "workflow design",
+        "AI systems",
+        "LLM workflow"
+      ],
+      "resource_type": "Article",
+      "description": "Explains how to design clear workflows for AI systems, including modular task decomposition and retrieval pipelines.",
+      "availability": "Available",
+      "location": "Online Access"
+    },
+    {
+      "title": "Writing Better Technical Reports",
+      "author": "L. Yip",
+      "topic": [
+        "project writing",
+        "technical writing",
+        "report writing"
+      ],
+      "resource_type": "Guide",
+      "description": "Practical advice for writing clear and well-structured technical reports, proposals, and coursework reports.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "Resource Guide to Group Presentation Design",
+      "author": "P. Cheung",
+      "topic": [
+        "presentation",
+        "coursework planning",
+        "communication",
+        "project writing"
+      ],
+      "resource_type": "Guide",
+      "description": "A guide to structuring academic presentations and preparing group project decks.",
+      "availability": "Online Access",
+      "location": "E-Library"
+    },
+    {
+      "title": "Agent Planning in Practice",
+      "author": "D. Lam",
+      "topic": [
+        "agent planning",
+        "workflow design",
+        "agentic AI"
+      ],
+      "resource_type": "Book",
+      "description": "Case studies on planning strategies for agent-based systems and multi-step task execution.",
+      "availability": "Available",
+      "location": "Main Library"
+    },
+    {
+      "title": "LLM Systems and Retrieval Pipelines",
+      "author": "S. Ho",
+      "topic": [
+        "LLM workflow",
+        "retrieval",
+        "workflow design"
+      ],
+      "resource_type": "Article",
+      "description": "Discusses retrieval pipelines and orchestration patterns in LLM-based systems.",
+      "availability": "Available",
+      "location": "Online Access"
+    },
+    {
+      "title": "Proposal Writing for Data Science Projects",
+      "author": "K. Chan",
+      "topic": [
+        "project writing",
+        "proposal",
+        "coursework"
+      ],
+      "resource_type": "Guide",
+      "description": "A concise guide to writing strong project proposals in data science and AI courses.",
+      "availability": "Available",
+      "location": "E-Library"
+    }
+  ]
+}
